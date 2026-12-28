@@ -1,43 +1,80 @@
 {
-  "project": "Original illustration — sample, not historical claim",
+  "project": "Original fictional mechanic benchmark \u2014 planning example, not an episode",
   "duration_seconds": 5,
   "fps": 30,
   "width": 1080,
   "height": 1920,
   "source_ledger": [
-    {"id": "S1", "claim": "Fictional original workshop scenario for testing", "url": "", "status": "fictional"}
+    {
+      "id": "S1",
+      "claim": "Original fictional bicycle repair scenario, no historical claim",
+      "url": "",
+      "status": "fictional"
+    }
   ],
   "cast": [
-    {"id": "inventor", "voice": "Charon", "style": "Mature warm Indonesian male, natural narration"}
+    {
+      "id": "mechanic",
+      "voice": "",
+      "style": "Original young adult mechanic, visual-only proof"
+    }
   ],
   "shots": [
     {
       "id": "shot_01",
       "start_frame": 0,
       "end_frame": 90,
-      "speaker": "inventor",
-      "cue": "Sebuah roda sederhana dapat mengubah aliran air.",
-      "visual": "Original rounded adult cartoon artisan studies a wooden water wheel in a detailed village workshop.",
-      "action": "Hand moves toward wheel rim and rotates the axle. Wheel turns without hand penetration.",
-      "camera": "Medium close-up slow dolly, focus on face and wheel",
-      "lighting": "Warm workshop window with cool soft fill and contact shadows",
-      "continuity": "Teal work shirt, brown trousers, wooden wheel with six spokes",
-      "source_ids": ["S1"],
-      "dramatization": true
+      "speaker": "mechanic",
+      "cue": "",
+      "visual": "Raka in teal mechanic jacket next to a copper bicycle in textured workshop; he actively tightens axle with a box wrench.",
+      "action": "Hand curls around wrench grip; wrench pivot stays aligned to axle; fixed-length two-bone arm bends.",
+      "camera": "Medium 3/4 angle, subtle dolly",
+      "lighting": "Warm window key, cool fill, physical contact shadows",
+      "continuity": "Same Raka master rig, bicycle and rag persist",
+      "source_ids": [
+        "S1"
+      ],
+      "dramatization": true,
+      "lead_asset_id": "raka_master",
+      "environment_asset_id": "workshop",
+      "hero_prop_ids": [
+        "bicycle",
+        "wrench",
+        "rag"
+      ],
+      "contact_target": "axle_wrench_pivot",
+      "entry_pose": "reaching",
+      "exit_pose": "torque applied",
+      "review_status": "pending"
     },
     {
       "id": "shot_02",
       "start_frame": 90,
       "end_frame": 150,
-      "speaker": "inventor",
-      "cue": "Lihat bagaimana ia berputar.",
-      "visual": "Close-up of wheel hub on the same bench and character hand in foreground.",
-      "action": "Axle rotation continues in previous direction; handle stays attached.",
-      "camera": "Low close-up locked on contact point",
-      "lighting": "Same motivated warm key and cool fill",
-      "continuity": "Same wheel and workshop, same clothing; no reset of rotation",
-      "source_ids": ["S1"],
-      "dramatization": true
+      "speaker": "mechanic",
+      "cue": "",
+      "visual": "Closer reaction shot of Raka checking the repaired axle.",
+      "action": "Eyes track the tool; brow relaxes and head lifts; same physical contact stays.",
+      "camera": "Medium close-up cut to reaction",
+      "lighting": "Same practical motivated lights and look",
+      "continuity": "Persistent props, same clothing, no reset in action",
+      "source_ids": [
+        "S1"
+      ],
+      "dramatization": true,
+      "lead_asset_id": "raka_master",
+      "environment_asset_id": "workshop",
+      "hero_prop_ids": [
+        "bicycle",
+        "wrench",
+        "rag"
+      ],
+      "contact_target": "axle_wrench_pivot",
+      "entry_pose": "torque applied",
+      "exit_pose": "relieved inspection",
+      "review_status": "pending"
     }
-  ]
+  ],
+  "native_render_required": true,
+  "look_approval_status": "pending"
 }

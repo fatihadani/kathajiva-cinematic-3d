@@ -1,0 +1,32 @@
+{
+  "stage": "proof",
+  "reference": {
+    "source_url": "",
+    "frames_inspected": false,
+    "motion_observed": false,
+    "comparison_limit": "Describe missing visual or motion evidence"
+  },
+  "render": {
+    "renderer": "",
+    "native_width": 540,
+    "native_height": 960,
+    "fps": 24,
+    "duration_seconds": 4,
+    "upscaled": false,
+    "tested_motion": false,
+    "user_approved_look": false,
+    "proof_label": "Technical preview only"
+  },
+  "reviews": {
+    "character": {"score": 0, "evidence": ""},
+    "acting": {"score": 0, "evidence": ""},
+    "interaction": {"score": 0, "evidence": ""},
+    "environment": {"score": 0, "evidence": ""},
+    "materials_lighting": {"score": 0, "evidence": ""},
+    "camera": {"score": 0, "evidence": ""},
+    "narrative_visual": {"score": 0, "evidence": ""},
+    "captions_finish": {"score": 0, "evidence": ""}
+  },
+  "observed_frames_or_cues": [],
+  "remaining_limitations": []
+}

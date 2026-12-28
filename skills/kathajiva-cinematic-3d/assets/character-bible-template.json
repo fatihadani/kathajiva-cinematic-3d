@@ -19,10 +19,42 @@
       "identity_invariants": [],
       "emotion_gestures": [],
       "age_variants": [],
-      "reference_assets": []
+      "reference_assets": [],
+      "master_rig_asset_id": "",
+      "mesh_topology": "",
+      "facial_controls": [],
+      "body_ik_controls": [],
+      "grip_contact_targets": [],
+      "material_ids": [],
+      "turnaround_proof_files": [],
+      "expression_proof_files": [],
+      "motion_test_file": "",
+      "source_license": ""
     }
   ],
   "environment_bibles": [
-    {"id":"location_1","period":"","layout":"","foreground":"","midground":"","background":"","materials":[],"lighting":"","continuity":[]}
-  ]
+    {
+      "id": "location_1",
+      "period": "",
+      "layout": "",
+      "foreground": "",
+      "midground": "",
+      "background": "",
+      "materials": [],
+      "lighting": "",
+      "continuity": [],
+      "hero_props": [],
+      "asset_ledger_ids": [],
+      "practical_lights": [],
+      "camera_blocking": [],
+      "environment_activity": [],
+      "approved_render_frames": []
+    }
+  ],
+  "look_approval": {
+    "status": "pending",
+    "approved_proof_id": "",
+    "approved_by_user": false,
+    "visual_reference_limit": ""
+  }
 }
