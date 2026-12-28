@@ -1,0 +1,170 @@
+{
+  "schema_version": "2.2",
+  "stage": "plan",
+  "project": "8-second example planning contract (replace with actual episode)",
+  "genre": "social fiction or documentary",
+  "reference_quality_profile": "reference-quality-profile.md",
+  "target": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 8,
+    "budget_rp": 0
+  },
+  "pipeline": {
+    "renderer_or_generation_model": "",
+    "renderer_availability_verified": false,
+    "native_render_verified": false,
+    "cost_verified_rp": null,
+    "lookdev_reference_files": [],
+    "production_style": "original rounded expressive cinematic 3D animation",
+    "proof_required": true,
+    "proof_user_approved": false
+  },
+  "cast": [
+    {
+      "id": "lead",
+      "identity": "Describe original face, hair, age, clothes, silhouette",
+      "rig_master_asset_id": "lead_rig",
+      "facial_controls": [
+        "gaze",
+        "eyelids",
+        "brows",
+        "jaw",
+        "mouth"
+      ],
+      "body_controls": [
+        "hands",
+        "arms",
+        "legs",
+        "root",
+        "spine"
+      ],
+      "turnaround_files": [],
+      "voice_role": "lead"
+    }
+  ],
+  "assets": [
+    {
+      "id": "lead_rig",
+      "kind": "character_rig",
+      "origin": "original",
+      "license": "original author-created",
+      "source_or_script": "fill in actual asset file/script",
+      "quality_review": "pending",
+      "cost_rp": 0
+    },
+    {
+      "id": "hero_prop",
+      "kind": "hero_prop",
+      "origin": "original",
+      "license": "original author-created",
+      "source_or_script": "fill in actual model file/script",
+      "quality_review": "pending",
+      "cost_rp": 0
+    },
+    {
+      "id": "location_01",
+      "kind": "environment",
+      "origin": "original",
+      "license": "original author-created",
+      "source_or_script": "fill in actual environment file/script",
+      "quality_review": "pending",
+      "cost_rp": 0
+    }
+  ],
+  "environments": [
+    {
+      "id": "location_01",
+      "asset_id": "location_01",
+      "story_role": "Explain why this location matters",
+      "foreground": "Story-specific foreground and actor/object placement",
+      "midground": "Functional scene architecture and objects",
+      "background": "Visible depth and believable surrounding activity",
+      "material_palette": [
+        "locally appropriate plaster",
+        "fabric",
+        "metal",
+        "wood"
+      ],
+      "lighting": "Motivated key, fill, rim and contact shadows for story",
+      "environment_motion": "Specify meaningful motion or intentional quiet"
+    }
+  ],
+  "proofs": [
+    {
+      "id": "acting_contact_environment",
+      "dimensions": [
+        "character_acting",
+        "physical_interaction",
+        "environment_camera_lighting"
+      ],
+      "story_specific": true,
+      "action": "Replace with actual challenging physical/emotional action",
+      "video_file": "",
+      "native_width": null,
+      "native_height": null,
+      "fps": null,
+      "observed_frames": [],
+      "status": "pending"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_001",
+      "start_frame": 0,
+      "end_frame": 120,
+      "narrative_beat_id": "beat_001",
+      "cue_or_intent": "Example action beat, replace with story-specific cue or intention",
+      "environment_id": "location_01",
+      "on_screen_cast_ids": [
+        "lead"
+      ],
+      "hero_asset_ids": [
+        "hero_prop"
+      ],
+      "action": "Describe the visible story action and what changes",
+      "actor_performance": "Visible gaze target, emotional arc, body weight and gesture",
+      "camera": "Motivated angle/perspective and movement for this beat",
+      "lighting": "Story-specific motivated lighting and material behavior",
+      "continuity_in": "Before-action state",
+      "continuity_out": "After-action state",
+      "physical_interaction": {
+        "required": true,
+        "actor_or_object": "lead",
+        "contact_target": "actual contact point on hero prop",
+        "expected_effect": "Visible plausible response or state change"
+      },
+      "intentional_repeat_reason": "",
+      "review_status": "pending"
+    },
+    {
+      "id": "shot_002",
+      "start_frame": 120,
+      "end_frame": 240,
+      "narrative_beat_id": "beat_002",
+      "cue_or_intent": "Example consequence/reaction; replace with actual story cue",
+      "environment_id": "location_01",
+      "on_screen_cast_ids": [
+        "lead"
+      ],
+      "hero_asset_ids": [
+        "hero_prop"
+      ],
+      "action": "Show the important consequence or expressive reaction from the action",
+      "actor_performance": "Character reacts with gaze, face, gesture and body; match previous pose",
+      "camera": "New motivated perspective reveals consequence or emotion",
+      "lighting": "Story-specific motivated lighting and material behavior",
+      "continuity_in": "Previous after-action state",
+      "continuity_out": "New changed state",
+      "physical_interaction": {
+        "required": false,
+        "actor_or_object": "",
+        "contact_target": "",
+        "expected_effect": ""
+      },
+      "intentional_repeat_reason": "",
+      "review_status": "pending"
+    }
+  ]
+}
