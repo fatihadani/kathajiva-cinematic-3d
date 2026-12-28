@@ -2,12 +2,12 @@
 
 ## Initial reference (Dec 28, 2026)
 User reference: https://www.youtube.com/shorts/YjtYv1K-dXw
-Title observed on YouTube: *Mobil Sport Ini Dipotong Biar Nggak Dikenalin (Part 3)*, channel @Kenapa_Slh. Playback remained buffering after a reload; do not claim to have watched it. The reference thumbnail was visible via a public index linked to https://i.ytimg.com/vi/YjtYv1K-dXw/mqdefault.jpg (see https://ytgrowtools.com/youtube-trending?cat=24&country=ID). Third-party indexing of the description reports an attribution to a Sketchfab 3D Porsche 911 GT3 RS model: https://viralshooter.com/v/YjtYv1K-dXw. That indicates use of a credited 3D object, not proof of the full production software or AI method. Do not download/copy any element unless a separate license is verified.
+Title observed on YouTube: *Mobil Sport Ini Dipotong Biar Nggak Dikenalin (Part 3)*, channel @Kenapa_Slh. Playback did not complete in either inspection; the poster frame was visibly available in YouTube player. Do not claim to have watched actual motion. The reference thumbnail was visible via a public index linked to https://i.ytimg.com/vi/YjtYv1K-dXw/mqdefault.jpg (see https://ytgrowtools.com/youtube-trending?cat=24&country=ID). Third-party indexing of the description reports an attribution to a Sketchfab 3D Porsche 911 GT3 RS model: https://viralshooter.com/v/YjtYv1K-dXw. That indicates use of a credited 3D object, not proof of the full production software or AI method. Do not download/copy any element unless a separate license is verified.
 
-### Clearly visible in the single thumbnail
+### Clearly visible in the single thumbnail / player poster
 - Rounded stylized 3D cartoon people: full rounded heads and facial features, large readable eyes, modeled dark hair, solid-color garments; stylization rather than the angular faceted stickman of prior Kathajiva work.
 - Contrast between simplified human characters and a recognizable detailed orange sports car, shiny surface and bright highlights.
-- Detailed enclosed workshop backdrop, overhead strip light, floor, walls, tools/vehicle, sparks and action at the car. Light and shadow create depth and separate the subjects. The central vertical image is bookended by darker cropped visual elements in the thumbnail itself; do not mistake the thumbnail montage for video framing.
+- Detailed enclosed workshop backdrop, overhead strip light, floor, walls, tools/vehicle, sparks and action at the car. Light and shadow create depth and separate the subjects. The directly viewed player poster shows the actual subjects close to the car, dynamic faces, glossy recognizable mechanical bodywork, trussed overhead roof and toolboards. Do not infer motion or timing from one still.
 - Practical action and its consequence are apparent from one frame (tool/metal with sparks). This is a useful show-don't-tell principle for any story.
 
 ### Not verified
@@ -18,3 +18,6 @@ For a different documentary: use original facial design, clothes, locations, phy
 
 ## Analysis sheet for new references
 Record source URL/file, access status, screenshots/timestamps actually examined, observed silhouette, head/body ratios, eyes/mouth/hair/clothing, mesh edge treatment, material roughness/specular, object/setting detail, foreground/midground/background, key/fill/rim light direction and color, shadow/DOF, focal length *estimate* (not fact), camera moves verified by consecutive frames, action and result, pacing and subtitle placement. Write separately: observed / inference / production recommendation. If only stills are available, explicitly leave motion and exact timing unverified.
+
+## v2 review principle
+When user supplies a rejected result, inspect actual decoded frames from beginning, middle and end before changing their workflow. In a previous short test, recurring giant fruit closeups, repeated toy-like foliage, very similar character faces, lead absence and an oversized dark subtitle band were clear evidence of a failed look. The v2 gate rejects these problems even if MP4 metadata passes. Never redistribute the rejected video or reference frame in a public repo.
