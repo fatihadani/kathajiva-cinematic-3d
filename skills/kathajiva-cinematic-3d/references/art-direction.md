@@ -1,0 +1,23 @@
+# Art direction: rounded stylized 3D cinematic documentary
+
+These are **recommended Kathajiva production values**, not measured specifications of the linked video. Adjust to the story, culture, environment, age and available renderer. Keep a unique identity.
+
+## Style anchor (use consistently when AI visual prompts are needed)
+```text
+Original cinematic stylized 3D animated documentary, expressive rounded adult cartoon characters with recognizable individual silhouettes, carefully sculpted smooth curved faces, readable large but proportionate eyes, sculpted hair masses, layered clothing with seams and folds, articulated anatomically believable arms and legs; authentic environment and detailed physical props, softly beveled edges, physically plausible materials with subtle variation, natural contact shadows, motivated key light and gentle fill with rim separation, realistic perspective and depth, cinematic framing, rich restrained palette, emotionally specific poses, vertical 9:16, high visual clarity.
+```
+Use only one meaningful expression/action prompt per shot. Explicitly name unique hair/facial structure/clothes/prop/camera. Exclude flat lighting, blocky voxel faces, stiff stick limbs, blank white backgrounds, extreme caricature, text/watermarks, incorrect fingers, floating props, tangled limbs, and imitation of reference characters. Negative prompts work only when the chosen generator supports them.
+
+## Character modeling and continuity
+- Adult cartoon proportion: approximately 4.5–6 heads tall; vary age and stature. Head rounded sculpted shape, cheek/jaw variation, eyes set into face rather than on top of it, expressive eyebrows, pupils with controlled gaze and catchlight. Hair as sculpted large strands/clumps with smaller silhouettes, not flat slab/cap. Maintain an original silhouette.
+- Use smooth-shaded UV spheres or sculpted meshes, bevel hard edges; reserve visible angular topology for wood/rock. Face with separate eyes, brows, nose, mouth and optionally tongue/teeth; animate mouth based on visemes where possible, otherwise actual amplitude and gestures, clearly distinguish the method. Hands with palm, thumb and readable digits where close; model shoulders, elbows, knees, ankles; animate joint angles, not sliding whole figure.
+- Clothing conveys place and period: layered top, collar, buttons/pocket, folds at joints, texture variation, shoes/sandals. Clothing and skin should have plausible roughness; avoid uniformly glossy plastic. Accent props associated with the character stay consistent. Different age and gender should be visible without stereotype.
+- Store face dimensions, head/body ratio, eye/iris colors, hair silhouette, skin tone, outfit colors, identifiers, anchor images/models, expression range, and age variants. Freeze base design before scene production; do not redesign face per scene. Do not publish recognizable person likeness as fact if only an artistic reconstruction; use original stylization.
+
+## Environment and objects
+Ground plane plus believable architecture or natural landscape. Establish geography and depth: near foreground object, main interaction, midground environment, softer background. Work surfaces, windows, wall variation, ground wear, tools, furniture, plants and context-specific activities. Detail supports explanation instead of filling every pixel. Physically recognizable props should have appropriate proportions (axle, wheel, hinge, hammer head, handles, tree roots, drain). Model props or use verified licenses; avoid unlicensed Sketchfab models or brand logos.
+
+## Materials and light
+Use a restrained palette (2–3 main hues, one accent; change with story). Diffuse skin roughness about .45–.7, subtle skin variation, matte fabric .65–.9, wood .55–.8, metal .2–.45 with plausible metalness, glass/paint where context warrants. These are starting values; inspect actual result.
+Three-point lighting adapted to scene: motivated warm key at 35–55 degrees, cool or neutral fill at lower strength, subtle rim for background separation, practical light in frame if indoors. Use real shadowing/ambient occlusion, bounce-like area fill and color contrast; avoid uniformly bright ambient render. Beveled shapes catch rim highlights, contact shadows plant feet and props. Avoid harsh black eye sockets. Day exterior uses warm directional sun, skylight and cool atmospheric depth. Night still has a readable key face.
+Cinematic look: moderate DOF focused on face/action where helpful (do not blur essential context), camera perspective rather than flat orthographic except explanatory maps, intentional color grading and restrained haze. Render test quality before committing full scenes.
