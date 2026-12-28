@@ -11,10 +11,10 @@ In a rejected prior test, sampled frames showed two nearly identical plastic-lik
 - Set: block foreground, midground, background; prop list and scene-specific geography. Model or license detailed story-critical assets. Establish material palette and lighting.
 
 ## Stage B — motion proof before committing full film
-Render 3–8 seconds on actual target pipeline. Use a **single original story-specific action** with setup, contact, response: e.g. mechanic grasps wrench and turns a nut, gardener places seedling in dug soil and pats it, worker lifts load and reacts to weight. Close-up on facial reaction plus wider contact shot. Static crop/zoom is not evidence. Proof should have no permanent subtitle box, no artificial voice, no need for full story.
+Render a **story-specific** 3–8 second proof on the actual target pipeline. A single proof or complementary clips must cover character acting, prop/physical interaction and environment/camera/lighting. Use original story-specific actions with setup, contact and response: e.g. mechanic grasps wrench and turns a nut, gardener places seedling in dug soil and pats it, worker lifts load and reacts to weight. Close-up on facial reaction plus wider contact shot. Static crop/zoom is not evidence. Proof should have no permanent subtitle box, no artificial voice, no need for full story.
 - Use fixed limb lengths/rig constraints; verify hands attach at contact, feet plant, gaze meets subject/object, posture conveys weight, tool and target really move or change.
 - Inspect first, middle/contact, reaction and last frames plus actual playback when supported. A few rendered stills are **not** a motion test.
-- Compare to the intended reference on visual dimensions below, not a subjective single numerical quality score. If the reference is inaccessible, label that comparison incomplete.
+- Compare the actual story-specific proof with [reference-quality-profile.md](reference-quality-profile.md) and the visual dimensions below, not a subjective single numerical quality score. If the reference is inaccessible, label that comparison incomplete.
 - For new style or prior rejection, send compact actual proof + high-res still for user approval. Do not proceed to 25–35 shots from an unapproved look. If user says it is ugly, ask what differs if needed, then change that look, renderer or asset choice and render a new proof. Stop if user cancels.
 
 ## Rubric (1 to 5; human visual reviews)

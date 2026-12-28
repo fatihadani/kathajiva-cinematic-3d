@@ -10,8 +10,11 @@ Title observed on YouTube: *Mobil Sport Ini Dipotong Biar Nggak Dikenalin (Part 
 - Detailed enclosed workshop backdrop, overhead strip light, floor, walls, tools/vehicle, sparks and action at the car. Light and shadow create depth and separate the subjects. The directly viewed player poster shows the actual subjects close to the car, dynamic faces, glossy recognizable mechanical bodywork, trussed overhead roof and toolboards. Do not infer motion or timing from one still.
 - Practical action and its consequence are apparent from one frame (tool/metal with sparks). This is a useful show-don't-tell principle for any story.
 
-### Not verified
-Full video shot sequence, exact camera moves, timing, facial animation, texture details, tools/render engine, music, or AI model. Do not infer specific software or exact lenses. If Fatih sends 3–6 screenshots or a silent permitted clip, expand this analysis with timecoded shot examples and revise the art bible; keep observations separated from the proposed design. No reference soundtrack or protected melody should be fetched, recreated or included. No video frames or thumbnail are bundled in this skill.
+### Later update
+The user later supplied a 15.4-second visual clip: motion, shot clusters and character behavior were examined from decoded frames. Read [reference-quality-profile.md](reference-quality-profile.md) for the updated evidence. Do not assume that the entire original YouTube Short or its audio was reviewed.
+
+### Still not verified
+Full original-video sequence, exact camera parameters, production tools/render engine, music, or AI model. Do not infer specific software or exact lenses. If Fatih sends 3–6 screenshots or a silent permitted clip, expand this analysis with timecoded shot examples and revise the art bible; keep observations separated from the proposed design. No reference soundtrack or protected melody should be fetched, recreated or included. No video frames or thumbnail are bundled in this skill.
 
 ## Translate techniques without copying
 For a different documentary: use original facial design, clothes, locations, physical props and action; retain only general qualities (rounded expressive geometry, modeled details, motivating lights, contact shadows, cinematic lens choice, object-specific reaction). Change palette and environment to the documented story. Do not replicate composition, distinctive characters, logo, branded objects or plot. Create a unique visual "payoff shot" specific to that story.
