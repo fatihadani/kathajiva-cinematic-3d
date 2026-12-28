@@ -1,0 +1,28 @@
+{
+  "project": "",
+  "visual_style": "Kathajiva original rounded cinematic 3D cartoon documentary",
+  "characters": [
+    {
+      "id": "protagonist",
+      "role": "main",
+      "age_period": "",
+      "culture_location": "",
+      "silhouette": "",
+      "head_body_ratio": "1:5",
+      "face_shape": "",
+      "eyes_eyebrows": "",
+      "hair_shape_color": "",
+      "skin_color": "",
+      "wardrobe": [],
+      "props": [],
+      "palette_hex": [],
+      "identity_invariants": [],
+      "emotion_gestures": [],
+      "age_variants": [],
+      "reference_assets": []
+    }
+  ],
+  "environment_bibles": [
+    {"id":"location_1","period":"","layout":"","foreground":"","midground":"","background":"","materials":[],"lighting":"","continuity":[]}
+  ]
+}
