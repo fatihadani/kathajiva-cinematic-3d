@@ -1,6 +1,6 @@
-# Kathajiva Cinematic 3D — v2.0
+# Kathajiva Cinematic 3D — v2.2
 
-Original reusable Agent Skill for stylized cinematic 3D documentary and social fiction in Indonesian. **The previous skill has been upgraded to require a real visual and animation proof, production-quality assets, and user look approval before mass rendering a new style.** A successful MP4 export is not proof of artistic quality.
+Original reusable Agent Skill for **any** stylized cinematic 3D documentary and social fiction in Indonesian. V2.2 is a universal visual-production protocol, not a preset workshop, vehicle chase, or night-street story. **The previous skill has been upgraded to require a real visual and animation proof, production-quality assets, and user look approval before mass rendering a new style.** A successful MP4 export is not proof of artistic quality.
 
 ## Install and invoke
 
@@ -11,6 +11,9 @@ Invoke `$kathajiva-cinematic-3d` with topic, reference, duration, dialogue/narra
 > Gunakan skill Kathajiva Cinematic 3D v2 untuk fiksi sosial 2 menit 40 detik. Gunakan gambar asli dan gerakan yang mendekati kualitas referensi; buat dulu uji gerak 3–8 detik dengan tokoh dan objek yang benar-benar berinteraksi. Gunakan karakter konsisten, lingkungan detail, dialog natural Indonesia, Google WAV, dan anggaran Rp0. Jangan mulai semua shot sebelum tampilan uji sesuai.
 
 ## What changed
+
+- New [reference-quality profile](skills/kathajiva-cinematic-3d/references/reference-quality-profile.md) derived from a privately supplied 15.4-second reference: actual cut clusters, independent character acting, material quality, foreground/midground/background, physical object movement, reaction cuts, tracking, and depth. No reference footage or audio is bundled. Apply these principles to the actual story genre; the reference setting is never mandatory.
+- New [visual reference audit](skills/kathajiva-cinematic-3d/scripts/reference_audit.py) for authorized local reference video (visual stream only), [scene production contract](skills/kathajiva-cinematic-3d/assets/scene-production-contract.json), and [contract validator](skills/kathajiva-cinematic-3d/scripts/validate_scene_contract.py) to make project-specific proof, asset licenses, cast continuity, physical actions, environments, and final review mandatory.
 
 - Strict [visual production gate](skills/kathajiva-cinematic-3d/references/v2-production-gate.md) and [production asset workflow](skills/kathajiva-cinematic-3d/references/asset-pipeline.md), with verified license starting points and free-render limits.
 - Mandatory real animation proof and original style reference; no toy primitive/simple slideshow substitute, giant subtitle strips, disappearing protagonist, repetitive object-only sequences, or falsely claimed native upscale.
@@ -25,12 +28,15 @@ Invoke `$kathajiva-cinematic-3d` with topic, reference, duration, dialogue/narra
 
 ![Actual Blender render from new benchmark](examples/benchmark-v2-still.png)
 
-The new motion benchmark has been rendered on Blender 4.3.2 CPU Cycles, 96 actual frames, no upscale, and inspected at multiple points. It proves physical hand/tool contact and shot timing infrastructure, not a full-quality facial/body rig or an exact reference match. A more advanced production rig and higher-sample render remain necessary for premium animation. The lookdev illustration is aspirational, not a claim that the Blender video matches it. The reference poster was inspected; playback did not complete, so original motion and software are unverified. User aesthetic approval is still pending. No copied original creator footage, soundtrack, user-provided rejected video or private information is included.
+The new motion benchmark has been rendered on Blender 4.3.2 CPU Cycles, 96 actual frames, no upscale, and inspected at multiple points. It proves physical hand/tool contact and shot timing infrastructure, not a full-quality facial/body rig or an exact reference match. A more advanced production rig and higher-sample render remain necessary for premium animation. The lookdev illustration is aspirational, not a claim that the Blender video matches it. The reference poster was originally inspected and browser playback did not complete; in v2.2 a user-supplied reference excerpt was inspected from many visual frames and candidate cuts. The full reference original, exact software/model and soundtrack are still unverified. User aesthetic approval is story-specific and must be checked on actual production proof. No copied original creator footage, soundtrack, user-provided rejected video or private information is included.
 
 ## Reproducible commands
 
 ```bash
 python skills/kathajiva-cinematic-3d/scripts/validate_episode.py skills/kathajiva-cinematic-3d/assets/episode-template.json
+python skills/kathajiva-cinematic-3d/scripts/validate_scene_contract.py skills/kathajiva-cinematic-3d/assets/scene-production-contract.json
+# For a user-provided local reference (private review, no audio):
+python skills/kathajiva-cinematic-3d/scripts/reference_audit.py reference.mp4 --out reference-audit
 blender -b -t 8 --python skills/kathajiva-cinematic-3d/scripts/cinematic-shot-v2.py -- --output proof.png --width 720 --samples 96 --frame 44 --engine cycles --blend proof.blend
 blender -b -t 8 --python skills/kathajiva-cinematic-3d/scripts/cinematic-shot-v2.py -- --animation --output frames --width 540 --fps 24 --samples 10 --engine cycles
 ffmpeg -framerate 24 -start_number 1 -i frames/%04d.png -vf 'hqdn3d=5:4:7:5' -c:v libx264 -pix_fmt yuv420p proof.mp4
