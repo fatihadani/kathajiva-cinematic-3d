@@ -1,0 +1,32 @@
+{
+  "stage": "proof",
+  "reference": {
+    "source_url": "https://www.youtube.com/shorts/YjtYv1K-dXw",
+    "frames_inspected": true,
+    "motion_observed": false,
+    "comparison_limit": "Only the visible player poster was inspectable. Playback did not complete. Motion quality and reference equivalence are unverified."
+  },
+  "render": {
+    "renderer": "Blender 4.3.2 Cycles CPU, original geometry, 10 samples for motion, mild video denoising; 96-sample separate 720x1280 still",
+    "native_width": 540,
+    "native_height": 960,
+    "fps": 24,
+    "duration_seconds": 4,
+    "upscaled": false,
+    "tested_motion": true,
+    "user_approved_look": false,
+    "proof_label": "Silent 540x960 technical motion proof. Not final production or claimed reference match."
+  },
+  "reviews": {
+    "character": {"score": 3, "evidence": "0.15s to 3.8s: continuous head and trousers, stable face/hair/clothing; face still simplified/toy-like, not matching the desired refined character target."},
+    "acting": {"score": 3, "evidence": "0.65–1.45s: arm rotates with wrench; 3.3–3.8s: eyes/brows/head change; movement is restrained and legs remain planted. Full walk cycle and dialogue rig are not proven."},
+    "interaction": {"score": 4, "evidence": "0.15–2.5s: hand remains visibly on wrench and aligned with axle; two-bone solver checks fixed lengths and grip error each of 96 frames. Actual mechanical nut rotation is not separately verified."},
+    "environment": {"score": 3, "evidence": "Rendered workshop has window, workbench, shelves, pegboard tools, cables, rims and brake components; single set only, level of clutter/material richness still lower than desired."},
+    "materials_lighting": {"score": 3, "evidence": "Separate rubber/steel/enamel/fabric/wood/plaster shaders and physical light/shadow; CPU preview still has noise and simplified sculpting."},
+    "camera": {"score": 3, "evidence": "Physical dolly with contact visible in first shot, cut to face reaction at 2.667 seconds. Left arm or part of object touches frame edge; improve shot blocking for final."},
+    "narrative_visual": {"score": 3, "evidence": "One original action and reaction, not a generic reused story. Four seconds does not test a complete story or narration alignment."},
+    "captions_finish": {"score": 3, "evidence": "No captions or giant overlays in silent diagnostic. 96 frames, native preview, no detected black or frozen intervals. Full narration, 1080p production, caption QC not included."}
+  },
+  "observed_frames_or_cues": ["0.15s: hand grasps wrench at start of action", "0.65s and 1.45s: fixed-length arm and tool angle change", "2.50s: settle while tool contact persists", "3.30s and 3.80s: angle change and face/body reaction"],
+  "remaining_limitations": ["Not a reference-quality match; user look approval is pending.", "Procedural object/limb rig is an interaction benchmark and not a full skeletal production-ready human.", "Raw CPU preview noise and simple facial shape/body silhouette need production-grade assets; no paid models used.", "The included AI lookdev image is aspirational art direction only, not a frame from the rendered MP4.", "Reference motion could not be played; no exact comparison, listening or real-time human playback claim."]
+}
